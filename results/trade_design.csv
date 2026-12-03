@@ -1,0 +1,8 @@
+,"10 stocks, vega","10 stocks, theta","5 stocks, vega","5 stocks, theta","3 stocks, vega","3 stocks, theta"
+Average P&L per year (kUSD),1070.83,1082.49,962.71,989.33,1018.8,1007.41
+Winning trades (%),83.41,91.0,80.09,91.47,76.3,91.47
+Winning years (%),94.44,88.89,88.89,83.33,88.89,88.89
+Worst trade (kUSD),-1418.05,-2042.74,-1461.9,-2042.59,-1150.17,-1839.28
+Worst year (kUSD),-1089.85,-1388.97,-1173.34,-1423.64,-851.13,-1090.62
+Max drawdown (kUSD),-3018.11,-4547.33,-3315.97,-4669.34,-2446.66,-4123.8
+Sharpe ratio (yearly P&L),1.14,1.18,1.02,1.04,1.13,1.12
